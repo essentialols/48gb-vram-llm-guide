@@ -246,3 +246,13 @@ Originally inspired by [this r/LocalLLaMA discussion](https://reddit.com/r/Local
 ## License
 
 MIT
+
+
+---
+
+## Related Guides
+
+- [48GB VRAM LLM Playbook](https://github.com/essentialols/48gb-vram-llm-guide) - Model selection, configs, and benchmarks for 48GB setups
+- [DevOps to Platform Engineering Guide](https://github.com/essentialols/devops-platform-engineering-guide) - Career transition paths and upskilling roadmaps  
+- [Go Modular Monolith Guide](https://github.com/essentialols/go-modular-monolith-guide) - Architecture patterns for large Go codebases
+
